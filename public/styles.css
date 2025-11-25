@@ -1,0 +1,14 @@
+/* public/styles.css */
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:#f5f7fb; color:#222; }
+header { background:#022c43; color:white; padding:14px 20px; display:flex; align-items:center; gap:20px; }
+header h1 { margin:0; font-size:18px; }
+#nav { display:flex; gap:6px; flex-wrap:wrap; }
+#nav button { background:#055b8c; border:none; color:#fff; padding:6px 10px; border-radius:6px; cursor:pointer; font-size:13px; }
+#nav button:hover { background:#077bb3; }
+main { padding:20px; }
+section { background:white; border-radius:8px; padding:16px; box-shadow:0 4px 14px rgba(20,20,20,0.06); margin-bottom:12px; }
+form input, form select { margin-right:8px; padding:6px 8px; border-radius:6px; border:1px solid #ddd; }
+form button { padding:6px 10px; border-radius:6px; border:none; background:#0b6fab; color:white; cursor:pointer; }
+ul { list-style:none; padding:0; }
+li { padding:8px 0; border-bottom:1px dashed #eee; }
+footer { text-align:center; padding:12px; color:#666; font-size:13px; }
